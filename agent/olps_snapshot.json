@@ -1,0 +1,37 @@
+{
+  "nyse-o.mat": {
+    "url": "https://raw.githubusercontent.com/OLPS/OLPS/9120783cd59a7966b0f78e2b5668030a4378b8af/Data/nyse-o.mat",
+    "sha256": "d69006454ac25b3eead931fd7964a15da6f13d3383dea1c652c1cd8a3b3a1b0e",
+    "days": 5651,
+    "assets": 36,
+    "hdf5": false
+  },
+  "nyse-n.mat": {
+    "url": "https://raw.githubusercontent.com/OLPS/OLPS/9120783cd59a7966b0f78e2b5668030a4378b8af/Data/nyse-n.mat",
+    "sha256": "9b68189218f845a54c6760b1c37a100aa7437498a0df79e7178772735e76808e",
+    "days": 6431,
+    "assets": 23,
+    "hdf5": true
+  },
+  "tse.mat": {
+    "url": "https://raw.githubusercontent.com/OLPS/OLPS/9120783cd59a7966b0f78e2b5668030a4378b8af/Data/tse.mat",
+    "sha256": "5e623ef7656ca2ce9d028db7f640913e6f015d60364ccccd3b6f63c8f83857ce",
+    "days": 1259,
+    "assets": 88,
+    "hdf5": false
+  },
+  "msci.mat": {
+    "url": "https://raw.githubusercontent.com/OLPS/OLPS/9120783cd59a7966b0f78e2b5668030a4378b8af/Data/msci.mat",
+    "sha256": "889a89f67f8d6ebae56befae7e63fd3ff61ad4b47e9ee53f5f1d8d06b404b128",
+    "days": 1043,
+    "assets": 24,
+    "hdf5": false
+  },
+  "djia.mat": {
+    "url": "https://raw.githubusercontent.com/OLPS/OLPS/9120783cd59a7966b0f78e2b5668030a4378b8af/Data/djia.mat",
+    "sha256": "4e268f3f35ee133680805f972477ac6021f54c58d372eec78b03ffc8dcde718c",
+    "days": 507,
+    "assets": 30,
+    "hdf5": false
+  }
+}

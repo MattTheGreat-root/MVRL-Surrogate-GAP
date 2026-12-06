@@ -1,0 +1,82 @@
+{
+  "Europe_25_Portfolios_ME_BE-ME_daily_CSV.zip": {
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_25_Portfolios_ME_BE-ME_daily_CSV.zip",
+    "sha256": "46b47fce90f088077cac3ab7e32c74eb9fdd1542191035920c0ff3dbfbc67a0d",
+    "columns": 25,
+    "coverage": {
+      "first": "19900702",
+      "last": "20261030",
+      "trading_days": 9480
+    }
+  },
+  "Europe_3_Factors_Daily_CSV.zip": {
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_3_Factors_Daily_CSV.zip",
+    "sha256": "23542b0392a94b3307081d4f087a8d018cec410c5d623c8939990fb02edfe414",
+    "columns": 4,
+    "coverage": {
+      "first": "19900702",
+      "last": "20261030",
+      "trading_days": 9480
+    }
+  },
+  "Japan_25_Portfolios_ME_BE-ME_daily_CSV.zip": {
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_25_Portfolios_ME_BE-ME_daily_CSV.zip",
+    "sha256": "7cdcd0796a69045374aaeee6a6c7f67f63c3789d467befaa2e42d7c6cf59e8a5",
+    "columns": 25,
+    "coverage": {
+      "first": "19900702",
+      "last": "20261030",
+      "trading_days": 9480
+    }
+  },
+  "Japan_3_Factors_Daily_CSV.zip": {
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_3_Factors_Daily_CSV.zip",
+    "sha256": "7088408ba38e3fb63f685c10c125aa55d4cb5d7afea37a2890f7dad9c9505190",
+    "columns": 4,
+    "coverage": {
+      "first": "19900702",
+      "last": "20261030",
+      "trading_days": 9480
+    }
+  },
+  "North_America_25_Portfolios_ME_BE-ME_daily_CSV.zip": {
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/North_America_25_Portfolios_ME_BE-ME_daily_CSV.zip",
+    "sha256": "76d8c84777cc6cc4083d45df4053f470fb98b68930d038c2fe6bebd607fac4cd",
+    "columns": 25,
+    "coverage": {
+      "first": "19900702",
+      "last": "20261030",
+      "trading_days": 9480
+    }
+  },
+  "North_America_3_Factors_Daily_CSV.zip": {
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/North_America_3_Factors_Daily_CSV.zip",
+    "sha256": "1ecd6fa824f880a5968fd54ec3165b5a2171901cffd8e40a56a6059bd2cc9f71",
+    "columns": 4,
+    "coverage": {
+      "first": "19900702",
+      "last": "20261030",
+      "trading_days": 9480
+    }
+  },
+  "Asia_Pacific_ex_Japan_25_Portfolios_ME_BE-ME_daily_CSV.zip": {
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_25_Portfolios_ME_BE-ME_daily_CSV.zip",
+    "sha256": "00029955b83235b4e1fcf27304344eb6be5b3329eac28cb524c407dbb2732622",
+    "columns": 25,
+    "coverage": {
+      "first": "19900702",
+      "last": "20261030",
+      "trading_days": 9480
+    }
+  },
+  "Asia_Pacific_ex_Japan_3_Factors_Daily_CSV.zip": {
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Asia_Pacific_ex_Japan_3_Factors_Daily_CSV.zip",
+    "sha256": "e71c898121e10e125f2d523456ec21ed98aeb3545505b19f32cc71e93c8ff67c",
+    "columns": 4,
+    "coverage": {
+      "first": "19900702",
+      "last": "20261030",
+      "trading_days": 9480
+    }
+  }
+}

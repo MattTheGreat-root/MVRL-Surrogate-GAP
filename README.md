@@ -10,6 +10,8 @@ Research code for reward alignment in portfolio reinforcement learning. The expe
 
 For the next experiment see the [portfolio agent design, benchmark and compute budget](agent/PLAN.md). The [public data downloader](agent/fetch_public.py) checks the daily industry and factor inputs against a frozen snapshot. The [Mac pilot results](agent/results/mac_weekly/README.md) include net performance, paired intervals and an independent daily accounting check. The [trade experiments and 2026 replay](agent/results/weekly_repair/README.md) examine the cost of the agent’s decisions and test a revised policy.
 
+The [public benchmark and implementation handoff](agent/ICML_IMPLEMENTATION_HANDOFF.md) sets out the conference experiments and includes the command for the neural Mac run.
+
 ## Original allocation study
 
 ### Research disclosures

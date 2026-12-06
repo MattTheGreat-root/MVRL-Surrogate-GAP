@@ -16,8 +16,8 @@ from fetch_public import ROOT, fetch
 def daily_panel(path):
     with ZipFile(path) as archive:
         lines = archive.read(archive.namelist()[0]).decode("latin-1").splitlines()
-    start = next(i for i, line in enumerate(lines) if line.startswith(","))
-    end = next(i for i in range(start + 1, len(lines)) if not lines[i][:8].isdigit())
+    start = next(i for i, line in enumerate(lines) if line.lstrip().startswith(","))
+    end = next((i for i in range(start + 1, len(lines)) if not lines[i][:8].isdigit()), len(lines))
     prices = pd.read_csv(io.StringIO("\n".join(lines[start:end])), index_col=0)
     prices.index = pd.to_datetime(prices.index.astype(str), format="%Y%m%d")
     return prices.replace([-99.99, -999.0], np.nan) / 100

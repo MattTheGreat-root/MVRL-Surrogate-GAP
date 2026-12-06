@@ -1,0 +1,20 @@
+{
+  "implementation": "b38f657b56d08920582eea5e2d08f39c94fc71b3fda6d8dec596f19d55dbb95d",
+  "torch": "2.15.0",
+  "numpy": "2.5.3",
+  "pandas": "3.1.2",
+  "machine": "arm64",
+  "updates": 250,
+  "regions": [
+    "US_industries",
+    "Europe",
+    "Japan"
+  ],
+  "seeds": [
+    11
+  ],
+  "device": "cpu",
+  "smoke": false,
+  "training_before": "2008-01-01",
+  "last_maturity": "2013-12-27"
+}

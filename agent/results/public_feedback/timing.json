@@ -1,0 +1,14 @@
+{
+  "calibration_updates": 2000,
+  "market": "US_industries",
+  "seed": 11,
+  "seconds_by_arm": {
+    "executed": 0.5532831250166055,
+    "repeat_executed": 0.8496178329805844,
+    "random_label": 0.5428789160214365,
+    "all": 0.8275703750259709,
+    "paired": 0.8599288340192288,
+    "one_step": 0.5063754579750821
+  },
+  "projected_training_minutes": 6.209481811558362
+}
