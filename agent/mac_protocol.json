@@ -1,0 +1,13 @@
+{
+  "panel": "first value-weighted daily 49-industry return block",
+  "training_start": 1995, "validation": [2008, 2013], "development": [2014, 2025],
+  "seeds": [11, 23, 47], "fee_bps": [10, 0, 5, 25], "primary_fee_bps": 10,
+  "primary_query": "SMB", "anchor_log_probability": 0.5,
+  "other_action_log_probability": "0.5/7", "logging_paths_per_seed": 4,
+  "query_logging": "Randomly shift a four-path factorial binary query assignment independently each date. Alternate factorial columns by week. Each consecutive query pair occurs once per date.",
+  "fqi": {"ridge": 0.01, "iterations": 15, "discount": 0.95},
+  "timing": "Annual expanding refit. Use completed labels strictly before January 1. No boundary-crossing rewards in reported scores. Carry holdings across years within each evaluation period.",
+  "statistics": {"paired_circular_bootstrap": 10000, "blocks_weeks": [13, 6, 26], "seed": 2911},
+  "gate": "2008-2013 mean-seed net Sharpe of sequential all-action FQI must exceed GMV and both direct optimizers at 10 bp. Mean mandate score must equal or exceed sequential executed-only FQI. Accounting and chronology checks must pass.",
+  "secondary": "Report 2014-2025 annual walk-forward development under the same settings. Fee sensitivities reprice deployment with the primary fitted critics. No selection using this period."
+}
