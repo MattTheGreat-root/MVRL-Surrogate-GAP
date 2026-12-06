@@ -1,0 +1,56 @@
+{
+  "development_1": {
+    "horizon_weeks": 1,
+    "trades": 611,
+    "mean_gain_bp": -1.6472870469154528,
+    "interval_26week_blocks": [
+      -3.7033131412680897,
+      0.7101290273547335
+    ]
+  },
+  "development_4": {
+    "horizon_weeks": 4,
+    "trades": 609,
+    "mean_gain_bp": -2.0306348400895056,
+    "interval_26week_blocks": [
+      -7.176961588995815,
+      3.4420262094012783
+    ]
+  },
+  "development_13": {
+    "horizon_weeks": 13,
+    "trades": 603,
+    "mean_gain_bp": -5.811120047195381,
+    "interval_26week_blocks": [
+      -15.222079131526163,
+      3.374129597135483
+    ]
+  },
+  "validation_1": {
+    "horizon_weeks": 1,
+    "trades": 358,
+    "mean_gain_bp": -3.6173392146217602,
+    "interval_26week_blocks": [
+      -6.137770613231578,
+      -1.3480330885888097
+    ]
+  },
+  "validation_4": {
+    "horizon_weeks": 4,
+    "trades": 352,
+    "mean_gain_bp": -0.927020645879054,
+    "interval_26week_blocks": [
+      -8.409691540913029,
+      7.217433118949972
+    ]
+  },
+  "validation_13": {
+    "horizon_weeks": 13,
+    "trades": 332,
+    "mean_gain_bp": 6.00464153018599,
+    "interval_26week_blocks": [
+      -15.473851986705242,
+      32.830394981340035
+    ]
+  }
+}
