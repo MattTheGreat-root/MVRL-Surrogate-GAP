@@ -1,0 +1,4 @@
+{
+  "policy": "paired_weekly_anchor_start_guard",
+  "criterion": "maximum worst-period net Sharpe improvement over original"
+}

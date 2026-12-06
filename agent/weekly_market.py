@@ -102,14 +102,14 @@ class Week:
     hedge: float
 
 
-def make_weeks(industries, factors):
+def make_weeks(industries, factors, *, final_year=2025):
     dates = industries.index
     r = industries.to_numpy()
     f = factors[["Mkt-RF","SMB","HML","RF"]].to_numpy()
     closes = pd.Series(np.arange(len(dates)),index=dates).groupby(dates.to_period("W-FRI")).last().to_numpy()
     out = []
     for t, u, v in zip(closes, closes[1:], closes[2:]):
-        if not 1995 <= dates[t].year <= 2025:
+        if not 1995 <= dates[t].year <= final_year:
             continue
         past, ff = r[t-252:t], f[t-252:t]
         if not np.isfinite(past).all() or not np.isfinite(r[t:u+1]).all() or not np.isfinite(f[t-252:v+1]).all():

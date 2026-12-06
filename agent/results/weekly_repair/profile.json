@@ -1,0 +1,21 @@
+{
+  "total_seconds": 20.07635529199615,
+  "seconds": {
+    "inputs": 0.19371337501797825,
+    "make_weeks": 2.042430624976987,
+    "logged": 0.5856690829677973,
+    "fit": 0.607071792910574,
+    "evaluate": 7.503212130803149,
+    "summarize": 7.397910625004442,
+    "other_including_serialization": 1.746347660315223
+  },
+  "annual_seed_fits": 54,
+  "dated_rows_per_fit": [
+    676,
+    1563
+  ],
+  "features": 15,
+  "actions": 8,
+  "models_per_fit": 3,
+  "sequential_target_updates_after_initial_fit": 14
+}
