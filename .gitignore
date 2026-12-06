@@ -23,3 +23,7 @@ venv/
 tmp/
 # Optional PPO model binaries; actions, critics and metrics are tracked
 results/rl-extension/ppo-final/*.zip
+
+# Local market data and training checkpoints
+/agent/data/
+/agent/runs/

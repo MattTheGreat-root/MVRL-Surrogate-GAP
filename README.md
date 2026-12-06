@@ -8,6 +8,8 @@ Research code for reward alignment in portfolio reinforcement learning. The expe
 | Learning which signals to observe | [Signal selection, delayed feedback and regional replay](studies/signals/agent_benchmark/REPRODUCE.md) |
 | What to observe and how to hedge | [Three US portfolio panels, cost comparisons and joint checks](studies/README.md) |
 
+For the next experiment see the [portfolio agent design, benchmark and compute budget](agent/PLAN.md). The [public data downloader](agent/fetch_public.py) checks the daily industry and factor inputs against a frozen snapshot.
+
 ## Original allocation study
 
 ### Research disclosures
