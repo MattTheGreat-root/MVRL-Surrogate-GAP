@@ -1,0 +1,110 @@
+{
+  "pure_hedge_0_1": {
+    "loss": {
+      "label_shared": 15.557041766206634,
+      "label_context": 15.003416260057609,
+      "payoff_random": 17.2974466084234,
+      "payoff_value": 16.752475115680006,
+      "payoff_stakes": 17.189393428064577,
+      "no_query": 17.335630174821688
+    },
+    "random_minus_payoff": 0.5449714927433975,
+    "paired_mc_halfwidth": 0.06507824794800998
+  },
+  "pure_hedge_12_1": {
+    "loss": {
+      "label_shared": 16.33539785364647,
+      "label_context": 15.758701443912583,
+      "payoff_random": 17.2974466084234,
+      "payoff_value": 16.752475115680006,
+      "payoff_stakes": 17.189393428064577,
+      "no_query": 17.335630174821688
+    },
+    "random_minus_payoff": 0.5449714927433975,
+    "paired_mc_halfwidth": 0.06507824794800998
+  },
+  "pure_hedge_12_0.25": {
+    "loss": {
+      "label_shared": 19.443216490851842,
+      "label_context": 19.168528350500974,
+      "payoff_random": 17.2974466084234,
+      "payoff_value": 16.752475115680006,
+      "payoff_stakes": 17.189393428064577,
+      "no_query": 17.335630174821688
+    },
+    "random_minus_payoff": 0.5449714927433975,
+    "paired_mc_halfwidth": 0.06507824794800998
+  },
+  "pure_hedge_12_0": {
+    "loss": {
+      "label_shared": 21.63196948777969,
+      "label_context": 21.63196948777969,
+      "payoff_random": 17.2974466084234,
+      "payoff_value": 16.752475115680006,
+      "payoff_stakes": 17.189393428064577,
+      "no_query": 17.335630174821688
+    },
+    "random_minus_payoff": 0.5449714927433975,
+    "paired_mc_halfwidth": 0.06507824794800998
+  },
+  "common_0_1": {
+    "loss": {
+      "label_shared": 15.920407784351289,
+      "label_context": 15.935355602259003,
+      "payoff_random": 17.543649962222197,
+      "payoff_value": 17.27706903504259,
+      "payoff_stakes": 17.53824964403919,
+      "no_query": 17.42893669332047
+    },
+    "random_minus_payoff": 0.26658092717960996,
+    "paired_mc_halfwidth": 0.049130409250961925
+  },
+  "common_12_1": {
+    "loss": {
+      "label_shared": 16.639115868430665,
+      "label_context": 16.64072810668062,
+      "payoff_random": 17.543649962222197,
+      "payoff_value": 17.27706903504259,
+      "payoff_stakes": 17.53824964403919,
+      "no_query": 17.42893669332047
+    },
+    "random_minus_payoff": 0.26658092717960996,
+    "paired_mc_halfwidth": 0.049130409250961925
+  },
+  "common_12_0.25": {
+    "loss": {
+      "label_shared": 19.353395069397195,
+      "label_context": 19.352758852599738,
+      "payoff_random": 17.543649962222197,
+      "payoff_value": 17.27706903504259,
+      "payoff_stakes": 17.53824964403919,
+      "no_query": 17.42893669332047
+    },
+    "random_minus_payoff": 0.26658092717960996,
+    "paired_mc_halfwidth": 0.049130409250961925
+  },
+  "common_12_0": {
+    "loss": {
+      "label_shared": 21.65794182451647,
+      "label_context": 21.65794182451647,
+      "payoff_random": 17.543649962222197,
+      "payoff_value": 17.27706903504259,
+      "payoff_stakes": 17.53824964403919,
+      "no_query": 17.42893669332047
+    },
+    "random_minus_payoff": 0.26658092717960996,
+    "paired_mc_halfwidth": 0.049130409250961925
+  },
+  "fresh_2048": {
+    "loss": {
+      "label_shared": 19.262454851746337,
+      "label_context": 19.006728334683054,
+      "payoff_random": 17.29879072819533,
+      "payoff_value": 16.790290750846353,
+      "payoff_stakes": 17.231286589517794,
+      "no_query": 17.358622952612315
+    },
+    "random_minus_payoff": 0.5084999773489747,
+    "paired_mc_halfwidth": 0.04667016411553131
+  }
+}

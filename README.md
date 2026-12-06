@@ -1,14 +1,16 @@
-# Reward Alignment
+# What to Observe and How to Hedge
 
-**Certifying Reward Alignment in Portfolio Reinforcement Learning**
+Research code for reward alignment in portfolio reinforcement learning. The experiments connect the choice of a market signal to the allocation made after observing it. A common mean–variance objective lets us compare the value of an observation, the accuracy of the learned hedge, and its realized trading costs.
 
-**Manuscript status.** The associated manuscript has not yet been posted to arXiv.
+| Study | Code and replication materials |
+| --- | --- |
+| Certifying reward alignment | The original allocation library, covariance audit, saved policies and instructions below |
+| Learning which signals to observe | [Signal selection, delayed feedback and regional replay](studies/signals/agent_benchmark/REPRODUCE.md) |
+| What to observe and how to hedge | [Three US portfolio panels, cost comparisons and joint checks](studies/README.md) |
 
-Reference implementation and experiment outputs for auditing whether a portfolio reward and its learned policy implement a terminal mean–variance objective.
+## Original allocation study
 
-The implementation separates reward-design error, learning error and covariance-estimation error. It includes exact policy benchmarks, continuation-aware actor–critic and PPO experiments, residual-based deviation certificates, and historical allocation comparisons with trading costs.
-
-## Research disclosures
+### Research disclosures
 
 **Funding and computational resources.** This study received no project-specific research funding. No computing resources from Virginia Tech or the authors' other affiliated universities were used in this study.
 
@@ -112,9 +114,9 @@ Policy distance, financial deviation gain, fitted-objective loss and optimisatio
 | `figures/` | Generated figures for the original benchmark |
 | `archive/` | Historical Python implementations, retained for provenance and excluded from current experiments |
 
-## Scope
+## Scope of the original allocation study
 
-The certificate bounds the gain from a one-step deviation under the stated finite exogenous-state assumptions; it is not global-policy regret. Its independent-data version requires a fixed policy and critic, independent conditional observations and known return bounds. A nonpositive variance lower bound yields no finite certificate. The current neural experiments use one risky asset and two observed regimes. Multi-asset neural learning, dependent historical audit samples and a chronological real-data RL backtest remain outside the reported implementation.
+The certificate bounds the gain from a one-step deviation under the stated finite exogenous-state assumptions; it is not global-policy regret. Its independent-data version requires a fixed policy and critic, independent conditional observations and known return bounds. A nonpositive variance lower bound yields no finite certificate. The current neural experiments use one risky asset and two observed regimes. Multi-asset neural learning, dependent historical audit samples and a chronological real-data RL backtest were outside the original allocation study.
 
 ## Third-party code
 

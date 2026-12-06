@@ -1,0 +1,20 @@
+{
+  "months": 429,
+  "start": "1990-01",
+  "end": "2025-09",
+  "third_count": 427,
+  "sign_match": 0.8805620608899297,
+  "loss_minus_never_bp": {
+    "never": 0.0,
+    "random_expected": 0.8880258149245145,
+    "first": 1.2229441002941823,
+    "second": 1.2593787930016287,
+    "last": 0.18175455147773173,
+    "learned": 2.151093661594326,
+    "always": 2.664077444773544
+  },
+  "learned_minus_random_block_interval": [
+    -0.2186210852570011,
+    3.2100205700549216
+  ]
+}
