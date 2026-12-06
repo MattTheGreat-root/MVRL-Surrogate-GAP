@@ -1,0 +1,21 @@
+{
+  "checked_date_policy_seed_rows": 14025,
+  "max_absolute_difference": 6.661338147750939e-16,
+  "sequential_all_above_training_99pct_anchor_distance": {
+    "development": [
+      0.2403846153846154,
+      0.5368589743589743,
+      0.3525641025641026
+    ],
+    "validation": [
+      0.022508038585209004,
+      0.5080385852090032,
+      0.1639871382636656
+    ]
+  },
+  "seed_order": [
+    11,
+    23,
+    47
+  ]
+}
