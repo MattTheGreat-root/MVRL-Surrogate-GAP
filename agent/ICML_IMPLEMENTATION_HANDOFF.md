@@ -1,5 +1,7 @@
 # Public benchmark and implementation handoff
 
+**Current direction, 7 December 2026.** Continue from the [US implementation handoff](US_IMPLEMENTATION_HANDOFF.md). The first 20k run is complete. The document below records the earlier design.
+
 Updated 6 December 2026. Project: *What to Observe and How to Hedge: Reward Alignment in Portfolio Reinforcement Learning*. The older agent plan and repair protocol are historical records. This brief supersedes their proposed dependence on institutional stock data and their suggested order of future experiments. All primary experiments must run on publicly accessible data. The user will launch long Mac runs after receiving a tested command and estimate. No new cloud spending is authorized.
 
 ## The research decision
